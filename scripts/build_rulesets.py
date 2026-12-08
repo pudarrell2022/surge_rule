@@ -46,6 +46,7 @@ RULESETS = (
             Source("Anthropic", f"{ZYDOU}/anthropic.txt", "domain-set"),
             Source("Claude", f"{BM7_CLASH}/Claude/Claude.list"),
             Source("OpenAI", f"{BM7_CLASH}/OpenAI/OpenAI.list"),
+            Source("Gemini（含 AI Studio、NotebookLM、Gemini CLI）", f"{ZYDOU}/google-gemini.txt", "domain-set"),
             Source("OpenRouter（无公开列表）", lines=("DOMAIN-SUFFIX,openrouter.ai",)),
             Source(
                 "Claude / Anthropic 补充",
@@ -89,7 +90,6 @@ RULESETS = (
         (
             Source("Google", f"{BM7_CLASH}/Google/Google.list"),
             Source("YouTube", f"{ACL4SSR}/Ruleset/YouTube.list"),
-            Source("Gemini", f"{BM7_CLASH}/Gemini/Gemini.list"),
             Source("Spotify", f"{BM7_SURGE}/Spotify/Spotify.list"),
         ),
     ),
