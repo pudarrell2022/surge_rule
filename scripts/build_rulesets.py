@@ -61,8 +61,8 @@ RULESETS = (
         ),
     ),
     Ruleset(
-        "hk.list",
-        "大文件下载、没有地区限制的服务，Surge 中走 hk 组。须放在 Microsoft 规则之前，GitHub 属于微软。",
+        "foreign.list",
+        "对出口地区不敏感的境外服务，Surge 中走 Foreign Apps 组。须放在 Microsoft 规则之前，GitHub 属于微软。",
         (
             Source(
                 "Homebrew（原 homebrew.list）",
@@ -82,6 +82,7 @@ RULESETS = (
                 "T3 Code（无公开列表）",
                 lines=("DOMAIN-SUFFIX,t3.codes", "DOMAIN-SUFFIX,t3coderelay.com"),
             ),
+            Source("Telegram", f"{ACL4SSR}/Telegram.list"),
         ),
     ),
     Ruleset(
