@@ -5,7 +5,7 @@
 
 ## 目录与职责
 - `ruleset/ai.list`：AI 服务（Anthropic、Claude、OpenAI、Gemini、OpenRouter），对应 `ai` 组。
-- `ruleset/foreign.list`：对出口地区不敏感的境外服务（Homebrew、GitHub、Python、npm、Docker、Dropbox、T3 Code、Telegram、Spotify），对应 `foreign` 组。
+- `ruleset/foreign.list`：对出口地区不敏感的境外服务（Homebrew、GitHub、Python、npm、Docker、Dropbox、T3 Code、Telegram、Spotify），对应 `proxy` 组。
 - `ruleset/google.list`：Google 与 YouTube 服务，对应 `google` 组。
 - `ruleset/bybit.list`：Bybit 相关域名，对应 `bybit` 组，手写维护。
 - `scripts/build_rulesets.py`：从开源列表和手写条目合并生成 `ai.list`、`foreign.list`、`google.list`，来源和手写条目都在脚本的 `RULESETS` 里。

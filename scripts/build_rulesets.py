@@ -62,7 +62,7 @@ RULESETS = (
     ),
     Ruleset(
         "foreign.list",
-        "对出口地区不敏感的境外服务，Surge 中走 foreign 组。须放在 Microsoft 规则之前，GitHub 属于微软。",
+        "对出口地区不敏感的境外服务，Surge 中走 proxy 组。须放在 Microsoft 规则之前，GitHub 属于微软。",
         (
             Source(
                 "Homebrew（原 homebrew.list）",
