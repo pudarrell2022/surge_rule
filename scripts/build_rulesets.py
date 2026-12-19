@@ -41,7 +41,7 @@ class Ruleset:
 RULESETS = (
     Ruleset(
         "ai.list",
-        "AI 服务，Surge 中走 AI 组。Claude 的进程规则只在 macOS 有效，留在配置模板里。",
+        "AI 服务，Surge 中走 ai 组。Claude 的进程规则只在 macOS 有效，留在配置模板里。",
         (
             Source("Anthropic", f"{ZYDOU}/anthropic.txt", "domain-set"),
             Source("Claude", f"{BM7_CLASH}/Claude/Claude.list"),
@@ -62,7 +62,7 @@ RULESETS = (
     ),
     Ruleset(
         "foreign.list",
-        "对出口地区不敏感的境外服务，Surge 中走 Foreign Apps 组。须放在 Microsoft 规则之前，GitHub 属于微软。",
+        "对出口地区不敏感的境外服务，Surge 中走 foreign 组。须放在 Microsoft 规则之前，GitHub 属于微软。",
         (
             Source(
                 "Homebrew（原 homebrew.list）",
@@ -83,15 +83,15 @@ RULESETS = (
                 lines=("DOMAIN-SUFFIX,t3.codes", "DOMAIN-SUFFIX,t3coderelay.com"),
             ),
             Source("Telegram", f"{ACL4SSR}/Telegram.list"),
+            Source("Spotify", f"{BM7_SURGE}/Spotify/Spotify.list"),
         ),
     ),
     Ruleset(
-        "us.list",
-        "需要美国出口的服务，Surge 中走 US Apps 组。须放在 BanAD 之后，让广告域名先被拦截。",
+        "google.list",
+        "Google 与 YouTube 服务，Surge 中走 google 组。须放在 BanAD 之后，让广告域名先被拦截。",
         (
             Source("Google", f"{BM7_CLASH}/Google/Google.list"),
             Source("YouTube", f"{ACL4SSR}/Ruleset/YouTube.list"),
-            Source("Spotify", f"{BM7_SURGE}/Spotify/Spotify.list"),
         ),
     ),
 )
